@@ -27,7 +27,7 @@
 <main>
   <img class="icon" src="app_icon.png" alt="Metron app icon">
   <h1>Metron Privacy Policy</h1>
-  <p class="updated">Last updated: November 2026</p>
+  <p class="updated">Last updated: December 2026</p>
 
   <p>This policy explains what information the Metron app (package com.metronmaths.app) handles, why,
   and what you can do about it. Metron is developed and published on Google Play by
@@ -54,6 +54,13 @@
   The server keeps only a one-way cryptographic hash of your subscription token (so it can recognise
   your subscription without keeping the token itself) and a running total of the allowance you have
   used.</p>
+  <p>To protect the service from misuse, when you open the assistant the app asks Google Play, about
+  once a day, to confirm that it is the genuine Metron app from Google Play on a genuine Android device
+  (Google Play Integrity). Google Play services check this on your phone under Google's own privacy
+  policy and return a signed, encrypted answer, which the app sends to our server with your subscription
+  token. The answer says only whether the app and device pass these checks; it contains no name, email
+  address or device identifier. Our server checks it and discards it, and gives the app a pass that
+  lasts a day, which is kept on your phone and sent with each message.</p>
   <p>Google processes the messages it receives under its Gemini API terms and may keep them for a
   limited period, for example to detect abuse. The assistant is for people aged 18 and over. Please do not include personal information in your messages.</p>
 
@@ -81,7 +88,7 @@
   <p>We do not sell your information or share it for advertising. We use these service providers, who
   process information on our behalf: <strong>Google Cloud</strong> (hosts the AI server),
   <strong>Google Gemini API</strong> (writes AI replies), <strong>Google Forms and Google Sheets</strong>
-  (receive and store reports and feedback) and <strong>Google Play</strong> (purchases). We may also
+  (receive and store reports and feedback) and <strong>Google Play</strong> (purchases and the Play Integrity check). We may also
   disclose information if the law requires it.</p>
 
   <h2>How long we keep information</h2>
@@ -90,6 +97,7 @@
     <li>Subscription token hash and allowance total: deleted automatically 12 months after you last use the assistant.</li>
     <li>Server request logs (kept by Google Cloud), which include your IP address: 30 days.</li>
     <li>To stop abuse, the server briefly remembers, in memory only and for up to 10 minutes, the IP addresses that make repeated failed subscription checks. They are never written to storage.</li>
+    <li>Play Integrity answers: checked and discarded at once, never stored. The day pass is kept only on your phone.</li>
     <li>Error reports, AI answer reports and feedback: kept for up to 24 months, or until the problem is resolved if sooner, then deleted. An email address you give us is deleted once we have replied.</li>
   </ul>
 
